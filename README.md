@@ -294,6 +294,7 @@ Contributions are welcome! Please submit a pull request or open an issue if you 
 |-------------|------------------|-----------|
 | [Agno (Formerly Phidata)](https://www.agno.com/) | An open-source platform to build, ship and monitor agentic systems. | [Documentation](https://docs.agno.com/) \| [GitHub](https://github.com/agno-agi/agno) |
 | [Composio](https://composio.dev/) | Integration Platform for AI Agents & LLMs (works with LangChain, CrewAI, etc). | [Documentation](https://docs.composio.dev/) \| [GitHub](https://github.com/ComposioHQ/composio) |
+| [Honeydew](https://honeydew.ai/) | Semantic layer in your data warehouse. Plugin marketplace and 11 skills give coding agents (Claude Code, Codex, Cursor, Copilot CLI, Gemini CLI) governed access to Snowflake, Databricks, and BigQuery via MCP — same trusted model serves Tableau, Power BI, and Looker. | [Documentation](https://honeydew.ai/docs) \| [GitHub](https://github.com/honeydew-ai/honeydew-ai-coding-agents-plugins) |
 
 ## LLM Memory
 
